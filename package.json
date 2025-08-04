@@ -1,0 +1,20 @@
+{
+  "name": "printer-timestamp",
+  "version": "1.0.0",
+  "description": "定时打印时间戳的Node.js程序",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "keywords": [
+    "printer",
+    "timestamp",
+    "nodejs"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}
